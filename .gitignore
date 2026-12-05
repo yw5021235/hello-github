@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS / temp
+.DS_Store
+*.tmp
+*.log
